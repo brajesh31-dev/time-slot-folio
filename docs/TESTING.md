@@ -1,0 +1,3 @@
+# Verification plan
+
+Node model fixture checks 9,408 candidates against an independent minute-set oracle, explicit adjacent/overlapping/end cases and validation. Browser fixture uses pinned Playwright and an existing Chrome binary. At widths 320,390,768,1280 and both motion preferences, verify all pages/images, real native date/time constraints and valueAsNumber, invalid range and non-grid step, rejected overlaps, adjacency, real bar width/left, totals, keyboard duration, touch Add, undo/reset, archive, custom 404, local GET requests only, strict document overflow and no page errors. No actual hosted claim until verified workflow succeeds.
