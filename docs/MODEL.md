@@ -1,0 +1,3 @@
+# Interval model
+
+Three literal date tokens map to ordinal 0–2; no timezone conversion. Parse HH:MM into minute index with valid 24-hour fields. Allowed starts 540–705 in multiples of 15 relative to540. Duration in {15,30,45,60}; end ≤720. Same-date half-open overlap iff start < otherEnd and otherStart < end. The independent oracle constructs all occupied integer minutes per date and examines each candidate interval. All 9,408 combinations of nearby minute starts, dates, durations and titles are compared. Unknown dates, malformed times, non-grid and late-end starts are rejected. Text rows and actual bars use the sorted integer records, no invented progress or bookings.
