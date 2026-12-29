@@ -1,0 +1,3 @@
+# Accessibility
+
+Visible native labels, date/time controls, bounded selects and buttons. Native invalid constraints supply browser validation; a live status repeats the reason for invalid native input or rejected overlap. Text rows communicate date, range, study label and total independent of visual bars. The draft receipt gives native validity and valueAsNumber without relying on color. Focus outlines, skip link, semantic landmarks, narrow responsive stacking, native keyboard and touch and reduced-motion settings. Browser-specific date/time editor presentation varies; this is not full WCAG conformance certification.
